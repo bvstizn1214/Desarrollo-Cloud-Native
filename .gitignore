@@ -3,7 +3,13 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+# Base de datos local H2
+data/
 
+# Archivos H2
+*.mv.db
+*.trace.db
+target/
 ### STS ###
 .apt_generated
 .classpath
